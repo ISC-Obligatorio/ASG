@@ -36,6 +36,4 @@ No modules.
 | <a name="output_asg_id"></a> [asg\_id](#output\_asg\_id) | n/a |
 | <a name="output_asg_name"></a> [asg\_name](#output\_asg\_name) | n/a |
 | <a name="output_health_status"></a> [health\_status](#output\_health\_status) | Para mostrar cuando las instancias estén Healthy (la paso a main) |
-| <a name="output_instances_status"></a> [instances\_status](#output\_instances\_status) | n/a |
-| <a name="output_lb-dns"></a> [lb-dns](#output\_lb-dns) | DNS |
 <!-- END_TF_DOCS -->
